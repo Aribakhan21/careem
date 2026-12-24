@@ -1,0 +1,266 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    padding-left: 15px;
+    
+}
+.nav_img{
+    width: 100px;
+}
+.nav_left{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.nav_links{
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+    cursor: pointer;
+}
+.nav_logo{
+    width: 100px;
+}
+.nav_links{
+    font-size: 19px;
+}
+.services_select{
+    color: white;
+    background-color:black;
+    border: none;
+
+}
+.nav_right{
+    padding: 20px;
+    gap: 30px;
+    cursor: pointer;
+}
+.nav_right button{
+    margin:10px ;
+}
+.app_btn{
+    color: rgb(85, 235, 85);
+    background-color: rgb(8, 56, 8);
+    padding: 8px;
+    border-radius: 8px;
+    border:none ;
+    font-weight: bold;
+}
+.app_btn:hover{
+    color: rgb(153, 230, 153);
+    background-color: darkgreen;
+}
+.signin_btn{
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.signin_btn:hover{
+    color: rgb(22, 85, 22);
+}
+.language_select{
+    padding: 5px;
+    font-weight: bold;
+    color: white;
+    background-color: black;
+    border: none;
+}
+.hero_section{   
+    align-items: center;
+    justify-content: center;
+    display: flex; 
+    flex-direction: column;   
+    position: relative;
+    height: 80vh;
+
+    background-image: url(https://careem-public-web-media.media.careem.com/dubai_careem_green_final_1_5ec6948c2d.webp);
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+.hero_black{
+    background-color: black;
+    width: 100%;
+    height: 80vh;
+    opacity: 0.3;
+    position: absolute;
+}
+.main_hero{
+    text-align: center;
+    z-index: 2;
+}
+.main_hero p{
+    padding: 20px;
+}
+.second_para{
+    color: white;
+}
+.second_para span{
+    color: rgb(84, 230, 84);
+
+}
+.app_btns{
+    color: rgb(85, 235, 85);
+    background-color: rgb(8, 56, 8);
+    padding: 8px;
+    border-radius: 8px;
+    border:none ;
+    font-weight: bold;
+}
+.app_btns:hover{
+    color: rgb(153, 230, 153);
+    background-color: darkgreen;
+}
+.signin_btns{
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin: 20px;
+}
+.signin_btns:hover{
+    color: rgb(22, 85, 22);
+}
+.project_section{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    
+}
+.project_section h2{
+    font-size: 30px;
+}
+.project_section span{
+    color: rgb(2, 57, 2);
+}
+.project_section p{
+    font-size: 13px;
+}
+.services_section h1{
+    padding: 15px;
+    font-weight: bold;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.services{
+    display: flex;
+    padding: 40px;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.services_cards{
+    border: 2px solid rgb(255, 236, 236);
+    padding:30px ;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 1px 1px 1px rgb(255, 231, 231);
+}
+.services_cards h3{
+    padding-bottom: 10px;
+    font-size: 21px;
+    font-weight: bold;
+}
+.services_cards p{
+    line-height: 1.4;
+}
+.link{
+    color: rgb(35, 133, 35);
+    padding-top: 4px;
+}
+.services_cards:hover{
+    box-shadow: 1px 1px grey;
+}
+.qr_section{
+    display: flex;
+    justify-content: space-between;
+    padding:30px;
+    background: #40b334;
+background: linear-gradient(90deg, rgba(64, 179, 52, 1) 0%, rgba(44, 99, 70, 1) 50%, rgba(16, 92, 16, 1) 100%);
+    border-radius: 25px;
+    align-items: center;
+    width: 95%;
+    margin-left: 22px;
+        
+}
+.main_heading{
+    color: white;
+    margin-bottom: 13px;
+    font-size: 40px;
+    font-weight: bold;
+}
+.paragraph{
+    color: white;
+    margin-bottom: 15px;
+}
+.app_btnss{
+    margin-top: 8px;
+    border: none;
+}
+.app_btnsss{
+    margin-top: 15px;
+    position: relative;
+    top: 7px;
+}
+.qr_code img{
+    border-radius: 15px;
+}
+.footer_section{
+    display: flex;
+    justify-content: space-around;
+    padding: 17px;
+    margin-top: 40px;
+    background-color: rgb(1, 51, 1);
+    color: white;
+}
+.footers{
+    margin-top: 13px;
+}
+.footers p{
+    margin-top: 15px;
+    
+}
+.list ul li{
+    list-style-type: none;
+    margin-top: 13px;
+    
+}
+.head{
+    margin-top: 13px;
+}
+.list ul li:hover{
+    text-decoration: underline;
+}
+.links{
+    background-color: rgb(1, 51, 1);
+    color: white;
+    padding-top: 25px;
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+    border-top: 2px solid black;
+}
+.parra:hover{
+    text-decoration: underline;
+
+}
+
+
+
+    
